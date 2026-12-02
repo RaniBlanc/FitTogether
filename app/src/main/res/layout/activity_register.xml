@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:layoutDirection="rtl">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            style="@style/TextTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/action_register" />
+
+        <EditText
+            android:id="@+id/inputFullName"
+            style="@style/FormField"
+            android:autofillHints="name"
+            android:hint="@string/hint_full_name"
+            android:inputType="textPersonName" />
+
+        <EditText
+            android:id="@+id/inputEmail"
+            style="@style/FormField"
+            android:autofillHints="emailAddress"
+            android:hint="@string/hint_email"
+            android:inputType="textEmailAddress" />
+
+        <EditText
+            android:id="@+id/inputPassword"
+            style="@style/FormField"
+            android:autofillHints="newPassword"
+            android:hint="@string/hint_password"
+            android:inputType="textPassword" />
+
+        <Button
+            android:id="@+id/buttonBirthDate"
+            style="@style/Widget.Material3.Button.OutlinedButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="@string/action_pick_birth_date" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="@string/label_gender" />
+
+        <Spinner
+            android:id="@+id/spinnerGender"
+            style="@style/FormField"
+            android:entries="@array/genders" />
+
+        <EditText
+            android:id="@+id/inputCity"
+            style="@style/FormField"
+            android:autofillHints="addressLocality"
+            android:hint="@string/hint_city"
+            android:inputType="textCapWords" />
+
+        <Button
+            android:id="@+id/buttonRegister"
+            style="@style/FormField"
+            android:layout_marginTop="24dp"
+            android:text="@string/action_continue_to_fitness" />
+
+        <Button
+            android:id="@+id/buttonBackToLogin"
+            style="@style/Widget.Material3.Button.TextButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/action_back_to_login" />
+
+    </LinearLayout>
+</ScrollView>
