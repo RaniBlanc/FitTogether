@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <TextView
+        style="@style/TextTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/title_progress" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="@string/progress_chart_placeholder"
+        android:textColor="@color/ink_secondary" />
+
+    <EditText
+        android:id="@+id/inputWeight"
+        style="@style/FormField"
+        android:layout_marginTop="24dp"
+        android:hint="@string/hint_weight_kg"
+        android:importantForAutofill="no"
+        android:inputType="numberDecimal" />
+
+    <Button
+        android:id="@+id/buttonSaveWeight"
+        style="@style/FormField"
+        android:text="@string/action_save_measurement" />
+
+</LinearLayout>

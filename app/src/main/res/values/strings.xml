@@ -1,3 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">FitTogether</string>
+    <string name="tagline">מתאמנים ביחד</string>
+
+    <string name="hint_email">אימייל</string>
+    <string name="hint_password">סיסמה</string>
+    <string name="hint_full_name">שם מלא</string>
+    <string name="hint_city">עיר מגורים</string>
+    <string name="hint_weight_kg">משקל (ק״ג)</string>
+    <string name="hint_radius">רדיוס חיפוש (ק״מ)</string>
+    <string name="hint_start_hour">משעה</string>
+    <string name="hint_end_hour">עד שעה</string>
+
+    <string name="label_gender">מגדר</string>
+    <string name="label_fitness_level">רמת כושר (1 מתחיל, 5 עילית)</string>
+    <string name="label_sports">ענפי ספורט מועדפים</string>
+    <string name="label_hours">שעות אימון מועדפות</string>
+
+    <string name="action_login">התחבר</string>
+    <string name="action_register">הרשמה</string>
+    <string name="action_new_account">צור חשבון חדש</string>
+    <string name="action_forgot_password">שכחתי סיסמה</string>
+    <string name="action_pick_birth_date">בחר תאריך לידה</string>
+    <string name="action_continue_to_fitness">המשך לבניית פרופיל כושר</string>
+    <string name="action_back_to_login">חזור להתחברות</string>
+    <string name="action_finish_onboarding">סיום והמשך</string>
+    <string name="action_edit_profile">עריכת פרופיל והגדרות</string>
+    <string name="action_edit">ערוך נתונים</string>
+    <string name="action_save">שמור שינויים</string>
+    <string name="action_logout">התנתק מהמערכת</string>
+    <string name="action_save_measurement">שמור מדד</string>
+    <string name="action_add_samples">הוסף אירועי דוגמה</string>
+
+    <string name="title_onboarding">פרופיל הכושר שלי</string>
+    <string name="title_edit_profile">עריכת פרטים אישיים</string>
+    <string name="title_events">אימונים בסביבה</string>
+    <string name="title_upcoming">אימונים קרובים</string>
+    <string name="title_progress">ההתקדמות שלי</string>
+
+    <string name="error_fill_all_fields">יש למלא את כל השדות</string>
+    <string name="error_enter_email">יש להזין אימייל</string>
+    <string name="error_short_password">הסיסמה צריכה להכיל לפחות 6 תווים</string>
+    <string name="error_choose_sport">יש לבחור לפחות ענף ספורט אחד</string>
+    <string name="error_invalid_numbers">יש להזין מספרים תקינים</string>
+    <string name="error_radius_range">הרדיוס צריך להיות בין 0 ל-100 ק״מ</string>
+    <string name="error_hours_range">השעות צריכות להיות בין 0 ל-24</string>
+    <string name="error_weight_range">יש להזין משקל בין 20 ל-300 ק״ג</string>
+    <string name="error_firebase_missing">Firebase עדיין לא מחובר: יש להוסיף את הקובץ google-services.json לתיקיית app (הוראות בקובץ README)</string>
+
+    <string name="reset_email_sent">נשלח מייל לאיפוס הסיסמה</string>
+    <string name="profile_saved">הפרטים נשמרו</string>
+    <string name="weight_saved">המדד נשמר בהצלחה</string>
+    <string name="welcome_user">שלום, %1$s</string>
+    <string name="home_summary">אימונים: %1$d · נקודות: %2$d · רצף: %3$d</string>
+    <string name="profile_stats">רמה %1$d · %2$d נקודות · רצף %3$d</string>
+    <string name="event_subtitle">%1$s · %2$s · %3$s</string>
+    <string name="event_details">%1$.1f ק״מ · %2$d/%3$d משתתפים · קושי %4$d</string>
+    <string name="event_match"> · התאמה %1$d%%</string>
+    <string name="event_details_soon">מסך פרטי האירוע יתווסף בגרסת בטא 1</string>
+    <string name="empty_events">אין כרגע אימונים קרובים</string>
+    <string name="progress_chart_placeholder">גרף ההתקדמות יתווסף בגרסת בטא 1</string>
+
+    <string name="nav_home">בית</string>
+    <string name="nav_events">אימונים</string>
+    <string name="nav_progress">התקדמות</string>
+    <string name="nav_profile">פרופיל</string>
+
+    <string-array name="genders">
+        <item>זכר</item>
+        <item>נקבה</item>
+        <item>אחר</item>
+    </string-array>
 </resources>
