@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "930504780153",
+    "project_id": "fittogether-b23f1",
+    "storage_bucket": "fittogether-b23f1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:930504780153:android:13e3336c7e3eb08129a7a8",
+        "android_client_info": {
+          "package_name": "com.fittogether"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDDXIfbodbcP0IViofLli-mfUE06Nq1QT4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
