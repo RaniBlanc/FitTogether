@@ -21,16 +21,6 @@
 - תמונת פרופיל עדיין לא נתמכת.
 - המרחק לאירוע מחושב כרגע מנקודה קבועה בתל אביב, עד שיתווסף GPS.
 
-## הרצה
-
-1. לשכפל את המאגר ולפתוח את התיקייה ב-Android Studio.
-2. ב-[Firebase Console](https://console.firebase.google.com) ליצור פרויקט ולהוסיף אפליקציית Android עם שם החבילה `com.fittogether`.
-3. להוריד את `google-services.json` ולהעתיק אותו לתיקיית `app/` (הקובץ לא עולה ל-Git).
-4. ב-Authentication להפעיל את שיטת ההתחברות Email/Password.
-5. ליצור מסד Cloud Firestore, להדביק בלשונית Rules את התוכן של `firestore.rules` וללחוץ Publish.
-6. לבצע Sync Project with Gradle Files ולהריץ (API 26 ומעלה).
-
-בלי `google-services.json` הפרויקט אמור להיבנות, והאפליקציה מציגה הודעה שצריך לחבר את Firebase.
 
 ## תרחיש בדיקה ראשי
 
