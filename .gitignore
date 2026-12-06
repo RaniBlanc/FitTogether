@@ -14,8 +14,6 @@
 .cxx
 local.properties
 
-# Firebase configuration file - each developer downloads it from the Firebase console
-app/google-services.json
 
 # Android Studio personal settings
 .idea/
